@@ -58,7 +58,7 @@ public class DeviceManager {
 
             boolean isAbove95 = true;
 
-            while (ptr > 0 && ptr >= n - 3) {
+            while (ptr >= 0 && ptr >= n - 3) {
                 if (readings.get(ptr).getValue() < 95) {
                     isAbove95 = false;
                     break;
