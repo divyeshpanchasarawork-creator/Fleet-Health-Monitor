@@ -30,9 +30,9 @@ public class DevicePool {
             if (d.getZone().equals(zone)) {
                 int state = d.getDeviceState();
 
-                if (state == 1) summary[0]++;
-                if (state == 2) summary[1]++;
-                if (state == 3) summary[2]++;
+                if (state == 0) summary[0]++;
+                if (state == 1) summary[1]++;
+                if (state == 2) summary[2]++;
             }
         }
 

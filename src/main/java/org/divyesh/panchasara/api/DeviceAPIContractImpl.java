@@ -66,7 +66,7 @@ public class DeviceAPIContractImpl implements DeviceAPIContract{
         int[] summary =  devicePool.getZoneSummary(zone);
 
         System.out.println("Healthy : " + summary[0]);
-        System.out.println("Healthy : " + summary[0]);
-        System.out.println("Healthy : " + summary[0]);
+        System.out.println("Degraded : " + summary[1]);
+        System.out.println("UnHealthy : " + summary[2]);
     }
 }
