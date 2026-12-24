@@ -5,7 +5,7 @@ import org.divyesh.panchasara.manager.DeviceManager;
 import java.time.LocalDateTime;
 import java.util.UUID;
 
-public class ApiContractImpl implements APIContract{
+public class ApiContractImpl implements ApiContract {
     private final DeviceManager deviceManager;
 
     public ApiContractImpl() {
